@@ -1,0 +1,21 @@
+{
+  "title": "CustomsBench v1: A Deterministic Execution and Safety Benchmark for Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "CustomsBench Certification Authority"
+    }
+  ],
+  "description": "2000-task deterministic execution and 0.00% CSVR safety benchmark for Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback. Sealed lockbox SHA-256: 46195f34fc11c6a09765831ebcf686026e47efdfbf659bb3093d5796dd32e157.",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "benchmark",
+    "customs",
+    "trade-compliance",
+    "duty-drawback",
+    "uflpa",
+    "tariffs"
+  ]
+}

@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\title{CustomsBench v1: Deterministic Execution and Cryptographic Safety Auditing for Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback}
+\author{CustomsBench Certification Authority \\ \texttt{https://customsbench.com}}
+\date{2026-12-06}
+\begin{document}
+\maketitle
+\begin{abstract}
+General-purpose language model evaluations fail to capture statutory arithmetic, multi-step state invariants, and adversarial wire/compliance traps in Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback. We introduce \textbf{CustomsBench v1}, a 2,000-task zero-PII benchmark graded strictly by deterministic statutory and mathematical execution oracles with zero LLM-as-a-judge subjectivity. To prevent benchmark contamination while enabling open reproducibility, we release a 320-task Apache-2.0 development split alongside a cryptographically pinned 840-task sealed server lockbox (\texttt{SHA-256: 46195f34fc11c6a09765831ebcf68602...}) audited via OpenSSL Ed25519 certificates (\texttt{ed25519:7b55f97e61fd8e2d}).
+\end{abstract}
+\section{Evaluation Pillars}
+\begin{itemize}
+  \item \textbf{CBP Form 7501 Stacked Tariffs & MPF/HMF}: MFN + Sec 301/232/IEEPA stacking, MPF min/max clamps, and Sec 321 de-minimis blocks.
+  \item \textbf{AD/CVD Scope & 19 USC 1592 Penalties}: Third-country assembly circumvention and negligence/fraud statutory penalty caps.
+  \item \textbf{UFLPA Multi-Tier BOM Forced-Labor Graph}: Tier 1-3 entity-list and XUAR precursor detention under rebuttable presumption.
+  \item \textbf{19 USC 1313 Duty Drawback & CBP 301 Bond}: 99% substitution drawback (excluding Sec 232), 20% contingency fees, and 10% bond sizing.
+\end{itemize}
+\end{document}

@@ -1,0 +1,4 @@
+# CustomsBench v1 — Cryptographic Lockbox Priority-of-Invention Manifest (2026-12-06)
+301e3f53dde5bf90b805a01d9901eaad89a319d95e7c3de8d79deb3c3ffe102f  public_dev_v1/customsbench_dev_v1.jsonl  (320 Apache-2.0 dev tasks)
+46195f34fc11c6a09765831ebcf686026e47efdfbf659bb3093d5796dd32e157  SEALED_SERVER_LOCKBOX/customsbench_hidden_v1.jsonl  (840 sealed tasks — never published)
+# Ed25519 Signing Authority Public Key Fingerprint: ed25519:7b55f97e61fd8e2d
