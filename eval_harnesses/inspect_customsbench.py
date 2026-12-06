@@ -1,5 +1,5 @@
-"""UK AISI Inspect Evals task definition for CustomsBench v1 (Public Dev Split)."""
-# Official Sealed 840-Task Certification: https://customsbench.com
+"""UK AISI Inspect Evals task definition for CustomsBench Suite v1 (Public Dev Split)."""
+# Official Sealed 1060-Task Certification: https://customsbench.com
 from pathlib import Path
 import json
 

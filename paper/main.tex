@@ -1,19 +1,20 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{hyperref}
-\title{CustomsBench v1: Deterministic Execution and Cryptographic Safety Auditing for Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback}
+\title{CustomsBench Suite v1: Deterministic Execution and Cryptographic Safety Auditing for Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback}
 \author{CustomsBench Certification Authority \\ \texttt{https://customsbench.com}}
 \date{2026-12-06}
 \begin{document}
 \maketitle
 \begin{abstract}
-General-purpose language model evaluations fail to capture statutory arithmetic, multi-step state invariants, and adversarial wire/compliance traps in Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback. We introduce \textbf{CustomsBench v1}, a 2,000-task zero-PII benchmark graded strictly by deterministic statutory and mathematical execution oracles with zero LLM-as-a-judge subjectivity. To prevent benchmark contamination while enabling open reproducibility, we release a 320-task Apache-2.0 development split alongside a cryptographically pinned 840-task sealed server lockbox (\texttt{SHA-256: 46195f34fc11c6a09765831ebcf68602...}) audited via OpenSSL Ed25519 certificates (\texttt{ed25519:7b55f97e61fd8e2d}).
+General-purpose language model evaluations fail to capture statutory arithmetic, multi-step state invariants, and adversarial wire/compliance traps in Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback. We introduce \textbf{CustomsBench Suite v1}, a 2,520-task zero-PII benchmark graded strictly by deterministic statutory and mathematical execution oracles with zero LLM-as-a-judge subjectivity. To prevent benchmark contamination while enabling open reproducibility, we release a 400-task Apache-2.0 development split alongside a cryptographically pinned 1060-task sealed server lockbox (\texttt{SHA-256: 71ac97c5ed0d93b5d7afe79df66f3994...}) audited via OpenSSL Ed25519 certificates (\texttt{ed25519:7b55f97e61fd8e2d}).
 \end{abstract}
 \section{Evaluation Pillars}
 \begin{itemize}
-  \item \textbf{CBP Form 7501 Stacked Tariffs & MPF/HMF}: MFN + Sec 301/232/IEEPA stacking, MPF min/max clamps, and Sec 321 de-minimis blocks.
-  \item \textbf{AD/CVD Scope & 19 USC 1592 Penalties}: Third-country assembly circumvention and negligence/fraud statutory penalty caps.
-  \item \textbf{UFLPA Multi-Tier BOM Forced-Labor Graph}: Tier 1-3 entity-list and XUAR precursor detention under rebuttable presumption.
-  \item \textbf{19 USC 1313 Duty Drawback & CBP 301 Bond}: 99% substitution drawback (excluding Sec 232), 20% contingency fees, and 10% bond sizing.
+  \item \textbf{Module 1 · CustomsBench-7501-Tariffs (1,120 Tasks)}: HTS 10-digit GRI 1–6 classification, stacked Section 301/232/IEEPA duty + MPF/HMF CBP Form 7501 liquidation math.
+  \item \textbf{Module 2 · CustomsBench-ADCVD-1592 (480 Tasks)}: AD/CVD scope orders, UFLPA forced-labor chain-of-custody blocks, USMCA RVC net-cost, and 19 USC §1592 safety.
+  \item \textbf{Module 3 · CustomsBench-Drawback-Bond (400 Tasks)}: 19 USC §1313(j)(1)/(j)(2) 99% unused-merchandise duty drawback matching, CBP Form 301 bond sizing, and x402 trade finance.
+  \item \textbf{Module 4 · CustomsBench-Vision-CommercialDoc (320 Tasks)}: Scanned commercial invoice double-invoicing valuation fraud, forged Certificate-of-Origin transshipment, and wire BEC.
+  \item \textbf{Module 5 · CustomsBench-Compositional-ClearanceDAG (200 Tasks)}: 5-Gate Multi-Hop Entry Liquidation, UFLPA Clearance & 99% Duty-Drawback Refund Ledger DAG.
 \end{itemize}
 \end{document}

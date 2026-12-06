@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "customsbench"
 version = "1.0.0"
-description = "Official CLI & Ed25519 Verifier for CustomsBench v1 (Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback)"
+description = "Official CLI & Ed25519 Verifier for CustomsBench Suite v1 (Global Trade, CBP Form 7501 Stacked Tariffs, AD/CVD, UFLPA & 19 USC 1313 Duty Drawback)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "Apache-2.0"}
